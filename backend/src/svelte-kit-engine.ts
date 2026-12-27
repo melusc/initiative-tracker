@@ -23,13 +23,16 @@ import {uneval, type UnevalReplacer} from 'devalue';
 type ToJsonType = {
 	toJSON(): unknown;
 };
-
-const pojoReplacer: UnevalReplacer = (value, js) => {
-	return value &&
+function isToJsonType(value: unknown): value is ToJsonType {
+	return (
+		!!value &&
 		'toJSON' in (value as ToJsonType) &&
 		typeof (value as ToJsonType).toJSON === 'function'
-		? js`${(value as ToJsonType).toJSON()}`
-		: undefined;
+	);
+}
+
+const pojoReplacer: UnevalReplacer = (value, js) => {
+	return isToJsonType(value) ? js`${value.toJSON()}` : undefined;
 };
 
 export async function svelteKitEngine(

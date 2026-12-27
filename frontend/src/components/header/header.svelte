@@ -32,11 +32,10 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 	const loginLink = new RelativeUrl('/login');
 	const currentLink = new RelativeUrl(browser ? location.href : '/');
-	if (currentLink.path === '/login') {
-		loginLink.searchParams.set('redirect', '/');
-	} else {
-		loginLink.searchParams.set('redirect', currentLink.href);
-	}
+	loginLink.searchParams.set(
+		'redirect',
+		currentLink.path === '/login' ? '/' : currentLink.href,
+	);
 
 	function toggleMenu(event: MouseEvent | KeyboardEvent): void {
 		if (event.type === 'keydown') {
