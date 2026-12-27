@@ -10,7 +10,7 @@
 	},
 	"type": "module",
 	"devDependencies": {
-		"@lusc/eslint-config": "^21.1.0",
+		"@lusc/eslint-config": "^22.1.0",
 		"@lusc/tsconfig": "^8.0.0",
 		"@types/node": "^26.6.6",
 		"eslint": "^10.15.0",
