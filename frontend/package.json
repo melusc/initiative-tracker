@@ -15,19 +15,19 @@
 	"devDependencies": {
 		"@lusc/eslint-config": "^22.1.0",
 		"@lusc/tsconfig": "^8.0.0",
-		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.4.0",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@tsconfig/svelte": "^5.0.9",
-		"@typescript-eslint/parser": "^8.73.0",
-		"eslint": "^10.15.0",
+		"@typescript-eslint/parser": "^8.77.0",
+		"eslint": "^10.17.0",
 		"eslint-plugin-svelte": "^3.24.1",
-		"svelte": "^5.58.0",
-		"svelte-check": "^4.7.8",
-		"svelte-eslint-parser": "^1.10.1",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.2",
+		"svelte-eslint-parser": "^1.13.0",
 		"tslib": "^2.9.1",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.8"
+		"vite": "^8.4.6"
 	},
 	"dependencies": {
 		"@lusc/initiative-tracker-api": "workspace:^",
@@ -44,6 +44,6 @@
 		"url": "https://github.com/melusc/initiative-tracker.git"
 	},
 	"engines": {
-		"node": "^26.13.1"
+		"node": "^26.15.1"
 	}
 }
