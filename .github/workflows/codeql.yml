@@ -18,7 +18,7 @@ on:
 
 jobs:
   analyze:
-    uses: melusc/workflows/.github/workflows/codeql.yml@cf45f49094a48d456c8c08ecd3f17d8819480e92 # main
+    uses: melusc/workflows/.github/workflows/codeql.yml@962751721181efc1e041395ac7f67ed91bf92ade # main
     permissions:
       actions: read
       contents: read
